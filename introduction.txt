@@ -1,0 +1,3 @@
+Hello! My name is Kawuma Edward.
+I am a student learning GitHub and version control.
+I am excited to improve my programming skills
