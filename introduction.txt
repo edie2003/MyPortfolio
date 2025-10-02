@@ -1,3 +1,9 @@
-Hello! My name is Kawuma Edward.
+Hello My name is Kawuma Edward.
 I am a student learning GitHub and version control.
-I am excited to improve my programming skills
+I'm excited to build my programming skills
+
+My Hobbies & Interests:
+- Programming and coding
+- Reading technology blogs
+- Playing video games
+- Learning peoplez behaviours
